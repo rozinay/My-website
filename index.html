@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rosina Yeboah | Portfolio</title>
+    <meta
+      name="description"
+      content="Responsive personal portfolio website built with HTML, CSS, and vanilla JavaScript."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a href="#home" class="brand">Rosina Yeboah</a>
+
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#about">ABOUT</a>
+          <a href="#projects">PROJECTS</a>
+          <a href="#skills">SKILLS</a>
+          <a href="#contact">CONTACT</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1>Hello, my name is Rosina Yeboah</h1>
+            <p class="hero-subtitle">
+              I'm a full-stack developer crafting thoughtful digital experiences with modern
+              tools, clean architecture, and a sharp eye for detail.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">View Me</a>
+              <a class="btn btn-secondary" href="#skills">Skills</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <img
+              src="yrosina.jpeg"
+              alt="Portrait of Rosina Yeboah"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="content-section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>About Me</h2>
+            <p>I blend product thinking, design sensibility, and reliable engineering.</p>
+          </div>
+
+          <div class="info-grid">
+            <article class="info-card">
+              <h3>Frontend Focus</h3>
+              <p>Building polished, responsive interfaces that feel intuitive on every device.</p>
+            </article>
+            <article class="info-card">
+              <h3>Backend Strength</h3>
+              <p>Designing dependable systems and APIs that support fast-moving teams.</p>
+            </article>
+            <article class="info-card">
+              <h3>Product Mindset</h3>
+              <p>Working closely with ideas, users, and goals to turn concepts into impact.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="content-section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Skills Overview</h2>
+            <p>A practical mix of modern tools across frontend, backend, and delivery.</p>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-card">
+              <div class="icon"><i class="fa-solid fa-code"></i></div>
+              <h3>Frontend</h3>
+              <ul>
+                <li>React / Redux / Angular</li>
+                <li>Javascript</li>
+                <li>Node.js</li>
+                <li>Bootstrap / Sass / Semantic</li>
+                <li>HTML5 / CSS3 / LESS</li>
+              </ul>
+            </article>
+
+            <article class="skill-card">
+              <div class="icon"><i class="fa-solid fa-database"></i></div>
+              <h3>Backend</h3>
+              <ul>
+                <li>Python / Django</li>
+                <li>Ruby / Rails</li>
+                <li>PHP</li>
+                <li>PostgreSQL / MySQL</li>
+                <li>MongoDB</li>
+              </ul>
+            </article>
+
+            <article class="skill-card">
+              <div class="icon"><i class="fa-solid fa-layer-group"></i></div>
+              <h3>Others</h3>
+              <ul>
+                <li>DevOps</li>
+                <li>Unit Testing</li>
+                <li>UX / UI / Design</li>
+                <li>Sketch / Wireframes</li>
+                <li>WordPress / Shopify</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="content-section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Featured Projects</h2>
+            <p>Selected work spanning product design, development, and launch support.</p>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card">
+              <h3>Northstar Platform</h3>
+              <p>Built a modular analytics dashboard with a focus on speed and clarity.</p>
+            </article>
+            <article class="project-card">
+              <h3>Atlas Commerce</h3>
+              <p>Delivered a multi-step storefront experience with a polished customer journey.</p>
+            </article>
+            <article class="project-card">
+              <h3>Pulse Studio</h3>
+              <p>Created a fast, conversion-friendly marketing site with reusable components.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="site-footer">
+      <div class="container footer-content">
+        <p>© 2026 Rosina Yeboah. Built with care.</p>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
